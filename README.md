@@ -7,7 +7,7 @@ view, no installer and no runtime dependency.
 
 ![The Crazy window](docs/screenshot.png)
 
-Windows 10/11 x64, about 670 KB, no runtime to install. Release builds are built
+Windows 10/11 x64, about 680 KB, no runtime to install. Release builds are built
 by GitHub Actions on every push.
 
 ## Features
@@ -73,7 +73,7 @@ cmake --build build
 ```
 
 The CRT is static (`/MT`), so the exe runs on a clean machine. The Release exe
-is about 670 KB. Only these libraries are linked: `user32 gdi32 shell32 ole32
+is about 680 KB. Only these libraries are linked: `user32 gdi32 shell32 ole32
 advapi32 psapi dwmapi comdlg32 d2d1 d3d11 dxgi dwrite dcomp`. `ntdll` is
 resolved at run time.
 
