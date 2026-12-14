@@ -1,0 +1,8 @@
+#include <windows.h>
+
+#define IDI_APP 101
+
+IDI_APP ICON "crazy.ico"
+
+// CREATEPROCESS_MANIFEST_RESOURCE_ID, RT_MANIFEST
+1 24 "app.manifest"
