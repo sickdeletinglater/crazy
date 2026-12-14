@@ -163,3 +163,5 @@ MIT, see [LICENSE](LICENSE).
 * Windows 11 gets DWM rounded corners. Windows 10 shows square corners.
 * The timed and threshold rules share one poll timer, so an automatic clean can
   start up to 5 s late while the window is hidden.
+
+yes ai was used to assist making this, mostly with the ui. if you don't like that don't use it 
